@@ -6,7 +6,7 @@
 | webpack           | nginx                                                  | host                      |
 | -------------     |:-------------:                                         | -----:                    |
 |localhost:80       |  未代理成功                                             | 127.0.0.1 wei-xiaoyi.com  |                     
-|localhost:8000     |wei-xiaoyi.com-> http://127.0.0.1:8000                  | 127.0.0.1 wei-xiaoyi.com  |
+|127.0.0.1:8000     |wei-xiaoyi.com-> http://127.0.0.1:8000                  | 127.0.0.1 wei-xiaoyi.com  |
 |wei-xiaoyi.com:80  | 无                                                     | 127.0.0.1 wei-xiaoyi.com  |
 |wei-xiaoyi.com:8000|wei-xiaoyi.com-> http://127.0.0.1(wei-xiaoyi.com):8000  | 127.0.0.1 wei-xiaoyi.com  |
 
