@@ -6,7 +6,7 @@
 |localhost:8000     |wei-xiaoyi.com-> http://127.0.0.1:8000                  | 127.0.0.1 wei-xiaoyi.com  |
 |wei-xiaoyi.com:80  | 无                                                     | 127.0.0.1 wei-xiaoyi.com  |
 |wei-xiaoyi.com:8000|wei-xiaoyi.com-> http://127.0.0.1:8000                  | 127.0.0.1 wei-xiaoyi.com  |
-|wei-xiaoyi.com:8000|wei-xiaoyi.com-> http://wei-xiaoyi.com:8000             | 127.0.0.1 wei-xiaoyi.com  |
+|同上               |wei-xiaoyi.com-> http://wei-xiaoyi.com:8000             | 127.0.0.1 wei-xiaoyi.com  |
 
 
       
