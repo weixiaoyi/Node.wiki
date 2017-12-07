@@ -9,7 +9,7 @@
 |wei-xiaoyi.com:80  | 无                                                     | 127.0.0.1 wei-xiaoyi.com  |
 |wei-xiaoyi.com:8000|wei-xiaoyi.com-> http://127.0.0.1(wei-xiaoyi.com):8000  | 127.0.0.1 wei-xiaoyi.com  |
 
-注意host一直是127.0.0.1 wei-xiaoyi.com
+注意host一直是127.0.0.1 wei-xiaoyi.com,webpack服务器端口不是80的就需要代理
 
 
 
